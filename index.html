@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            background-color: rgb(196, 194, 194);
+        }
+        .main{
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+
+        }
+        .content-left{
+            width: 300px;
+            height: 600px;
+            border-radius: 25px;
+            border: none;
+            background-color: white;
+            margin-right: 17px;
+            margin-bottom: 70px;
+
+        }
+        .content-right{
+            
+            width: 300px;
+            height: 600px;
+            border-radius: 25px;
+            border: none;
+            background-color: white;
+            margin: 17px;
+
+        }
+        .main-left{
+            display: flex;
+            justify-content: left;
+        }
+        img{
+            width: 50px;
+            position: relative;
+            left: 100px;
+            border-radius: 100%;
+            
+
+        }
+        b{
+            margin-left: 14px;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        label{
+            margin-left: 14px;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            
+        }
+        #search{
+            margin-left:14px ;
+            font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif ;
+            padding: 8px;
+            border: 1px solid lightgrey;
+            border-radius: 14px;
+            padding-right: 160px;
+            background-color: white;
+        }
+        #search2{
+            
+            
+            font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif ;
+            padding: 8px;
+            border: 1px solid lightgrey;
+            border-radius: 14px;
+            padding-right: 15px;
+            background-color:black;
+
+        }
+        #button1{
+            margin-left: 14px;
+            background-color: black;
+            padding: 5px;
+            border-radius: 14px;
+            padding-left: 15px;
+            padding-right: 15px;
+            border: none;
+            color: white;
+        }
+        #button2{
+            background-color: white;
+            border: 1px solid grey;
+            padding: 5px;
+            border-radius:14px;
+            margin-left: 10px;
+            color: grey;
+            padding-right: 15px;
+        }
+        #button3{
+            
+            background-color: white;
+            border: 1px solid grey;
+            padding: 5px;
+            border-radius:14px;
+            margin-left: 10px;
+            color: grey;
+
+        }
+        #button4{
+            
+            background-color: white;
+            border: 1px solid grey;
+            padding: 5px;
+            border-radius:14px;
+            margin-left: 10px;
+            color: grey;
+
+        }
+        .main3{
+            display:flex;
+            justify-content: left;
+        }
+        .content-left3{
+            width: 120px;
+            height: 120px;
+            background-color: lightgoldenrodyellow;
+            margin: 10px;
+            margin-left: 18px;
+        }
+        .content-right3{
+            
+            width: 120px;
+            height: 120px;
+            background-color: lightgoldenrodyellow;
+            margin: 10px;
+
+        }
+        #main4{
+            display: flex;
+            justify-content: left;
+        }
+        .content-left4{
+             width: 120px;
+            height: 120px;
+            background-color: lightgoldenrodyellow;
+            margin: 10px;
+            margin-left: 18px;
+
+        }
+        .content-right4{
+            
+            width: 120px;
+            height: 120px;
+            background-color: lightgoldenrodyellow;
+            margin: 10px;
+
+        }
+        #label1{
+            margin-left: 18px;
+            font-size: 12px;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        #label2{
+            
+            margin-left: 55px;
+            font-size: 13px;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+        }
+        #label3{
+            
+            margin-left: 55px;
+            font-size: 12px;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+        }
+        #b2{
+            margin-left: 85px;
+            font-size: 12px;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        #main5{
+            width: 280px;
+            background-color: lightgoldenrodyellow;
+            border-radius: 25px;
+            height: 220px;
+            margin: 10px;
+        }
+        #main6{
+            display: flex;
+            justify-content: center;
+        }
+        .sub-div{
+            width: 10px;
+            height: 10px;
+            border: 1px solid black;
+            background-color: white;
+            margin: 2px;
+            border-radius: 100%;
+        }
+        .sub-div2{
+            
+            width: 10px;
+            height: 10px;
+            border: 1px solid black;
+            background-color: black;
+            margin: 2px;
+            border-radius: 100%;
+
+        }
+        #label4{
+            margin-left: 100px;
+            color: orange;
+            font-weight: bold;
+        }
+        #b3{
+            color: orange;
+            margin-left: 15px;
+            font-size: 12px;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+        }
+        #label6{
+            
+            font-size: 12px;
+            margin-left: 15px;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+        }
+        .main7{
+            display: flex;
+            justify-content: left;
+            
+        }
+        .div1{
+            width: 40px;
+            height: 40px;
+            border: 1px solid lightgrey;
+            border-radius: 3px;
+            margin-left: 18px;
+            background-color: white;
+        }
+        .div2{
+            
+            width: 40px;
+            height: 40px;
+            border: 1px solid lightgrey;
+            border-radius: 3px;
+            margin-left: 8px;
+            background-color: white;
+        }
+        .div3{
+            
+            width: 40px;
+            height: 40px;
+            border: 1px solid lightgrey;
+            border-radius: 3px;
+            margin-left: 8px;
+            background-color: white;
+        }
+        .div4{
+            
+            width: 40px;
+            height: 40px;
+            border: 1px solid lightgrey;
+            border-radius: 3px;
+            margin-left:8px;
+            background-color: white;
+
+        }
+        #black{
+            width: 30px;
+            height: 30px;
+            border: none;
+            background-color: black;
+            border-radius: 6px;
+            margin: 4px;
+            
+        }
+        #orange{
+            
+            width: 30px;
+            height: 30px;
+            border: none;
+            background-color: orange;
+            border-radius: 6px;
+            margin: 4px;
+
+        }
+        #black2{
+            
+            
+            width: 30px;
+            height: 30px;
+            border: none;
+            background-color:rgb(73, 72, 72);
+            border-radius: 6px;
+            margin: 4px;
+        }
+        #orange2{
+            
+            width: 30px;
+            height: 30px;
+            border: none;
+            background-color: peru;
+            border-radius: 6px;
+            justify-content: center;
+            margin: 4px;
+
+        }
+        #img1{
+            width: 120px;
+            height:120px;
+            position: relative;
+            left: 2px;
+            bottom: 10px;
+            
+        }
+        
+      #img2{
+            width: 90px;
+            height:90px;
+            position: relative;
+            left: 2px;
+            top: 15px;
+        }
+        
+        #img3{
+            width: 135px;
+            height:135px;
+            position: relative;
+            left: 2px;
+            bottom:8px;
+        }
+        
+        #img4{
+            width: 100px;
+            height:100px;
+            position: relative;
+            left: 15px;
+            top: 10px;
+        }
+        
+        #img5{
+            width: 180px;
+            height:180px;
+            position: relative;
+            left: 40px;
+            top: 30px;
+        }
+        select{
+            margin-left: 14px;
+            padding: 5px;
+            border-radius: 15px;
+            border: 1px solid lightgrey;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        #submit{
+            margin-left: 14px;
+            padding:13px;
+            border-radius: 10px;
+            border: none;
+            color: white;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: orange;
+            padding-right: 110px;
+            padding-left: 110px;
+        }
+        #search-bar{
+            width: 30px;
+            height: 30px;
+            background-color: black;
+            border-radius: 5px;
+            margin-left: 12px;
+            border: none;
+        }
+        .main8{
+            display: flex;
+            justify-content: left;
+        }
+        #bar{
+            width: 10px;
+        }
+        
+
+            
+            
+            
+        
+    
+
+            
+        
+        
+
+
+
+    </style>
+</head>
+<body>
+    <br><br><br>
+    <div class="main">
+        <div class="content-left">
+            <br><br>
+            
+            <div class="main-left">
+                <div>
+                <label>Hi Jacky!</label>
+                <br>
+                <b>Good Morning!</b>
+                </div>
+                <div>
+                  <img src="logo.jpg" alt="">  
+                </div>
+            </div>
+                 <br>
+                <div class="main8">
+               <div>
+                 <button id="search">Search</button>
+               </div>
+                <div id="search-bar">
+                
+               </div>
+                </div>
+                <br><br>
+                <button id="button1">All</button>
+                <button id="button2">Nike</button>
+                <button id="button3">Addidas</button>
+                <button id="button4">Converse</button>
+                <br>
+                <div class="main3">
+                    <div class="content-left3">
+                        <br>
+                        <img id="img1" src="shoe.png" alt="">
+                    </div>
+                    <div class="content-right3">
+                      <img id="img2" src="shoe2.png" alt="">
+                    </div>
+                 </div>
+                 <label id="label1">Nike Air Force 1</label>
+                  <label id="label2">NikeCourt Air</label>
+                 <br>
+                 <b>$199.99</b>
+                <b id="b2">$250.0</b>
+                 <div id="main4">
+                    <div class="content-left4">
+                     <img id="img3" src="shoe3.png" alt="">
+                    </div>
+                    <div class="content-right4">
+                     <img id="img4" src="shoe4.png" alt="">
+                    </div>
+
+                 </div>
+                 <label id="label1">Nike Air Force</label>
+                 <label id="label3">Nike Air Force 1 Shadow</label>
+                 <br>
+                 <b>$450.99</b>
+                 <b id="b2">$330.0</b>
+                
+
+            
+
+
+
+        </div>
+        <div class="content-right">
+            <div id="main5">
+                <img id="img5" src="shoe5.png" alt="">
+                <br>
+                <div id="main6">
+
+                    <div class="sub-div">
+
+                    </div>
+                    <div class="sub-div2">
+
+                    </div>
+                    <div class="sub-div">
+
+                    </div>
+                </div>
+                  </div>
+            <b>Nike Air Force</b>
+                    <label id="label4">$50.00</label>
+                    <br>
+                    <b id="b3">4.5(15 Review)</b>
+                    <br>
+                    <b>Details</b>
+                    <br><br>
+                    <label id="label6">Nike Dri-Fit is polyester fabric designed to help you</label>
+                    <br>
+                    <label id="label6">Keep dry so you can more comfortably work harder.</label>
+                    <br>
+                    <label id="label6">Longer.</label>
+                    <br><br>
+                    <b>Color:</b>
+                    <br>
+                    <div class="main7">
+                        <div class="div1">
+                        <div id="black">
+
+                         </div>
+
+                        </div>
+                        <div class="div2">
+                            <div id="orange">
+
+                            </div>
+                           
+
+                            </div>
+
+                        
+                        <div class="div3">
+                         <div id="black2">
+                        </div>
+
+                        </div>
+                        <div class="div4">
+                        <div id="orange2"></div>
+
+                        </div>
+                    </div>
+                     <br>
+                    <b>Size:</b>
+                    <br>
+                    <select >
+                        <option value="">CHOOSE SIZE</option>
+                    </select>
+                    <br><br>
+                    <button id="submit">Buy Now</button>
+
+        </div>
+
+    </div>
+</body>
+</html>
